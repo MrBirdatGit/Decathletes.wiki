@@ -1,1 +1,1 @@
-Welcome to the Decathletes wiki!
+Decathletes wiki
