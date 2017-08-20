@@ -1,5 +1,3 @@
-Decathletes wiki
-
 ### 数学
 * 扩展欧几里得
 * 素数线性筛
